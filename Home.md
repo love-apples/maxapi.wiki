@@ -1,1 +1,1 @@
-Welcome to the maxapi wiki!
+Тут вы найдете базовую информацию по разработке на maxapi
