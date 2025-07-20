@@ -1,5 +1,3 @@
-# Вебхук (Webhook)
-
 ## Высокоуровневый запуск webhook через Dispatcher.handle\_webhook
 
 ```python
